@@ -25,13 +25,7 @@
 		<h1>Document OCR</h1>
 	</header>
 	<main class="container">
-		<section class="card">
-			<h2>Backend configuration</h2>
-			<label>Backend URL (your public Tailscale Funnel URL or local URL)
-				<input id="backendUrl" type="text" placeholder="https://kaltsit.taileac2a8.ts.net/">
-			</label>
-			<div class="small">Example: https://kaltsit.taileac2a8.ts.net</div>
-		</section>
+		
 
 		<section class="card">
 			<h2>Upload and process</h2>
@@ -53,7 +47,7 @@
 
 	<script>
 	(function() {
-		const backendInput = document.getElementById('backendUrl');
+		const backendInput = "https://kaltsit.taileac2a8.ts.net/";
 		const fileInput = document.getElementById('file');
 		const goBtn = document.getElementById('go');
 		const statusEl = document.getElementById('status');
